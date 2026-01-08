@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image Gallery</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark fixed-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand brand" href="./index.html">Image Gallery</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#nature">Nature</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#travel">Travel</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#food">Food</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Nature -->
+    <section class="gallery-section" id="nature">
+      <h1 data-aos="fade-down">Nature</h1>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card"><img src="images/nature1.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card"><img src="images/nature2.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card"><img src="images/nature3.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card"><img src="images/nature4.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card"><img src="images/nature5.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card"><img src="images/nature6.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card"><img src="images/nature7.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card"><img src="images/nature8.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card"><img src="images/nature9.jpg" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel -->
+    <section class="gallery-section" id="travel">
+      <h1 data-aos="fade-down">Travel</h1>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <div class="card"><img src="images/travel1.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="200">
+            <div class="card"><img src="images/travel2.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="300">
+            <div class="card"><img src="images/travel3.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <div class="card"><img src="images/travel4.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="200">
+            <div class="card"><img src="images/travel5.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="300">
+            <div class="card"><img src="images/travel6.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <div class="card"><img src="images/travel7.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="200">
+            <div class="card"><img src="images/travel8.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="300">
+            <div class="card"><img src="images/travel9.jpg" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food -->
+    <section class="gallery-section" id="food">
+      <h1 data-aos="fade-down">Food</h1>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col" data-aos="flip-left" data-aos-delay="100">
+            <div class="card"><img src="images/food1.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="200">
+            <div class="card"><img src="images/food2.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="300">
+            <div class="card"><img src="images/food3.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="100">
+            <div class="card"><img src="images/food4.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="200">
+            <div class="card"><img src="images/food5.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="300">
+            <div class="card"><img src="images/food6.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="100">
+            <div class="card"><img src="images/food7.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="200">
+            <div class="card"><img src="images/food8.jpg" loading="lazy" /></div>
+          </div>
+          <div class="col" data-aos="flip-left" data-aos-delay="300">
+            <div class="card"><img src="images/food9.jpg" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" data-aos="fade-up">
+      <p>© 2026 Image Gallery | Designed by Daniyal Ansari</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
